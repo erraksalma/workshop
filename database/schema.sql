@@ -1,0 +1,25 @@
+USE espace_membre;
+
+CREATE TABLE formations (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nom VARCHAR(100) NOT NULL UNIQUE
+);
+
+CREATE TABLE membres (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nom VARCHAR(50) NOT NULL,
+    prenom VARCHAR(50) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    mot_de_passe VARCHAR(255) NOT NULL,
+    formation_id INT NOT NULL,
+    date_creation DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (formation_id) REFERENCES formations(id)
+);
+
+CREATE TABLE connexions (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    membre_id INT NOT NULL,
+    date_connexion DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (membre_id) REFERENCES membres(id) ON DELETE CASCADE
+);
+
