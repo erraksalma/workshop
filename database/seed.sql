@@ -1,6 +1,6 @@
 USE espace_membre;
 
-SET @hash = 'COLLE_LE_HASH_ICI';
+SET @hash = '$2y$12$iQ3mMOZC9xqYNlopOWJRx.59DMucUMKPB3DYc0Gqh3c2BlIokZPeK';
 
 INSERT INTO formations (nom) VALUES
 ('Développement web'),

@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap");
+:root{color-scheme:light;--fond:#e8edf5;--carte:#fff;--texte:#172a4a;--bord:#b9c4d8;--bleu:#2447b8;--jaune:#f2b81e;--rouge:#b3261e;--ok:#17663a}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--fond:#0f1a30;--carte:#1a2947;--texte:#eef2fa;--bord:#46597f;--bleu:#4a6fe0;--rouge:#ff9a92;--ok:#86e0ac}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:var(--fond);color:var(--texte);font-family:"Trebuchet MS",Verdana,sans-serif}
+.carte{width:100%;max-width:420px;background:var(--carte);border-radius:14px;overflow:hidden;border:1px solid var(--bord)}
+header{background:#2447b8;color:#fff;padding:20px 28px;border-bottom:8px solid var(--jaune)}
+header p{margin:0 0 4px;font-size:14px}
+h1{margin:0;font-size:26px}
+main{padding:24px 28px}
+label{display:block;margin-bottom:6px;font-weight:bold;font-size:14px}
+input,select{width:100%;margin-bottom:16px;padding:11px;border:1px solid var(--bord);border-radius:8px;background:var(--carte);color:var(--texte);font:inherit}
+button,.bouton{display:block;width:100%;padding:12px;border:2px solid var(--bleu);border-radius:8px;background:var(--bleu);color:#fff;font:inherit;font-weight:bold;text-align:center;text-decoration:none;cursor:pointer}
+.secondaire{margin-top:10px;background:transparent;color:var(--texte)}
+.danger{border-color:#b3261e;background:#b3261e;color:#fff}
+a{color:var(--texte)}
+:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
+.erreur,.succes{margin:0 0 16px;padding:10px 12px;border-left:4px solid currentColor}
+.erreur{color:var(--rouge)}
+.succes{color:var(--ok)}
+.info{text-align:center;font-size:14px}
+
+
+/* Design */
+:root{--fond:#e6e4f7;--bord:#cbc7e6;--texte:#1d1b4b;--bleu:#4a3fd1}
+@media(prefers-color-scheme:dark){:root{--fond:#110f2b;--carte:#1c1a40;--texte:#f0effc;--bord:#46437a;--bleu:#6c60ea}}
+body{font-family:Figtree,Verdana,sans-serif}
+.carte{display:grid;grid-template-columns:1fr 1.15fr;max-width:860px;border-radius:24px;box-shadow:0 24px 60px -28px #1d1b4b}
+.carte[hidden]{display:none}
+header{display:flex;flex-direction:column;justify-content:space-between;gap:32px;padding:36px;border:0;background:radial-gradient(circle at 100% 0,#6a5cf0,transparent 60%),#1d1b4b}
+h1{font-family:"Bricolage Grotesque",Verdana,sans-serif;font-size:36px;line-height:1.1}
+main{padding:36px}
+.badge{aspect-ratio:1.6;display:flex;flex-direction:column;justify-content:space-between;padding:20px;border-radius:16px;background:linear-gradient(135deg,#8ff0d0,#ffd666);color:#1d1b4b;transform:rotate(-5deg);box-shadow:0 18px 30px -12px #000a}
+.badge i{width:38px;height:28px;border-radius:6px;background:#1d1b4b}
+.badge b{font-family:"Bricolage Grotesque",Verdana,sans-serif;font-size:22px}
+input,select{border-width:2px;border-radius:12px}
+input:focus,select:focus{border-color:var(--bleu)}
+button,.bouton{border-radius:999px;transition:filter .2s}
+button:hover,.bouton:hover{filter:brightness(1.12)}
+.secondaire{color:var(--texte)}
+@media(max-width:700px){.carte{grid-template-columns:1fr;max-width:440px}header,main{padding:24px}.badge{display:none}}
